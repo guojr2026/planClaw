@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find .:*)",
+      "Bash(npm test:*)",
+      "Bash(npm run:*)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(node -e ':*)",
+      "Bash(claude /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill)",
+      "mcp__plugin_context-mode_context-mode__ctx_batch_execute",
+      "Read(//c/Users/10213/.claude/plugins/marketplaces/ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max/**)",
+      "Bash(python scripts/search.py \"entertainment social retro warm vintage folk chinese nostalgic playful\" --design-system -p \"玉芬啊\")",
+      "Bash(du -sh dist/build/mp-weixin/*)",
+      "Bash(xargs ls:*)",
+      "Bash(sort -k5 -hr)",
+      "Bash(convert -size 200x200 xc:'#FFE4CC' -fill '#D4A574' -draw 'circle 100,100 100,50' -fill '#8B7355' -draw 'circle 70,80 70,75' -draw 'circle 130,80 130,75' -fill '#C44536' -draw 'ellipse 100,130 30,15 0,360' avatar.png)",
+      "Bash(mkdir:*)"
+    ]
+  }
+}

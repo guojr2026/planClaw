@@ -1,0 +1,27 @@
+{
+  "name": "玉芬啊",
+  "appid": "",
+  "description": "接地气的轻社交娱乐小程序",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "permission": {
+      "scope.userLocation": {
+        "desc": "获取位置信息用于展示本地相关内容"
+      }
+    },
+    "requiredPrivateInfos": []
+  },
+  "uniStatistics": {
+    "enable": false
+  }
+}

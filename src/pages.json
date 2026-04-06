@@ -1,0 +1,150 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "玉芬啊",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white",
+        "backgroundColor": "#F5E6D3"
+      }
+    },
+    {
+      "path": "pages/generator/avatar/avatar",
+      "style": {
+        "navigationBarTitleText": "形象定制",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/generator/quote/quote",
+      "style": {
+        "navigationBarTitleText": "语录生成",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/generator/poster/poster",
+      "style": {
+        "navigationBarTitleText": "海报制作",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/diary/list/list",
+      "style": {
+        "navigationBarTitleText": "玉芬日记",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/diary/create/create",
+      "style": {
+        "navigationBarTitleText": "写日记",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/diary/challenge/challenge",
+      "style": {
+        "navigationBarTitleText": "每日挑战",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/community/square/square",
+      "style": {
+        "navigationBarTitleText": "玉芬茶馆",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/community/topic/topic",
+      "style": {
+        "navigationBarTitleText": "话题详情",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/community/meme/meme",
+      "style": {
+        "navigationBarTitleText": "梗百科",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/game/dressup/dressup",
+      "style": {
+        "navigationBarTitleText": "穿搭大赛",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/game/quiz/quiz",
+      "style": {
+        "navigationBarTitleText": "年代问答",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/game/loveline/loveline",
+      "style": {
+        "navigationBarTitleText": "土味情话",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/pet/index/index",
+      "style": {
+        "navigationBarTitleText": "虚拟玉芬",
+        "navigationBarBackgroundColor": "#D4A574",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "玉芬啊",
+    "navigationBarBackgroundColor": "#D4A574",
+    "backgroundColor": "#F5E6D3",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#C44536",
+    "borderStyle": "black",
+    "backgroundColor": "#F5E6D3",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/images/tabbar/home.png",
+        "selectedIconPath": "static/images/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/diary/list/list",
+        "text": "日记",
+        "iconPath": "static/images/tabbar/diary.png",
+        "selectedIconPath": "static/images/tabbar/diary-active.png"
+      },
+      {
+        "pagePath": "pages/community/square/square",
+        "text": "茶馆",
+        "iconPath": "static/images/tabbar/community.png",
+        "selectedIconPath": "static/images/tabbar/community-active.png"
+      }
+    ]
+  }
+}

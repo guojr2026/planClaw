@@ -1,0 +1,94 @@
+// 玉芬啊 - 全局样式变量
+
+// =====================
+// 色彩体系 - 复古怀旧风
+// =====================
+
+// 主色调
+$color-primary: #D4A574;       // 暖黄色 - 主色
+$color-primary-light: #E8C9A8; // 浅暖黄
+$color-primary-dark: #B8956A;  // 深暖黄
+
+// 辅助色
+$color-secondary: #7BA087;     // 复古绿
+$color-secondary-light: #9CB8A5;
+$color-secondary-dark: #5D7D68;
+
+// 强调色
+$color-accent: #C44536;        // 砖红色
+$color-accent-light: #D66B5E;
+$color-accent-dark: #A33A2D;
+
+// 背景色
+$color-bg: #F5E6D3;            // 米黄背景
+$color-bg-light: #FAF3EB;      // 浅米黄
+$color-bg-card: #FFF8F0;       // 卡片背景
+
+// 文字色
+$color-text: #4A4A4A;          // 深灰文字
+$color-text-light: #7A7A7A;    // 浅灰文字
+$color-text-muted: #A0A0A0;    // 辅助文字
+$color-text-white: #FFFFFF;    // 白色文字
+
+// 边框色
+$color-border: #E0D0C0;        // 边框
+$color-border-light: #EDE4D8;  // 浅边框
+
+// =====================
+// 字体
+// =====================
+$font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+
+// 字号
+$font-size-xs: 20rpx;
+$font-size-sm: 24rpx;
+$font-size-base: 28rpx;
+$font-size-md: 32rpx;
+$font-size-lg: 36rpx;
+$font-size-xl: 40rpx;
+$font-size-xxl: 48rpx;
+
+// =====================
+// 间距
+// =====================
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-base: 24rpx;
+$spacing-md: 32rpx;
+$spacing-lg: 48rpx;
+$spacing-xl: 64rpx;
+
+// =====================
+// 圆角
+// =====================
+$radius-sm: 8rpx;
+$radius-base: 12rpx;
+$radius-md: 16rpx;
+$radius-lg: 24rpx;
+$radius-xl: 32rpx;
+$radius-round: 50%;
+
+// =====================
+// 阴影 - 复古纸张效果
+// =====================
+$shadow-sm: 0 2rpx 8rpx rgba(74, 74, 74, 0.1);
+$shadow-base: 0 4rpx 16rpx rgba(74, 74, 74, 0.15);
+$shadow-lg: 0 8rpx 32rpx rgba(74, 74, 74, 0.2);
+$shadow-retro: 4rpx 4rpx 0 $color-primary-dark;
+
+// =====================
+// 动画
+// =====================
+$transition-fast: 0.15s ease;
+$transition-base: 0.3s ease;
+$transition-slow: 0.5s ease;
+
+// =====================
+// 复古滤镜预设
+// =====================
+// 暖黄复古
+$filter-retro-warm: sepia(30%) saturate(80%) hue-rotate(10deg) brightness(105%);
+// 褪色怀旧
+$filter-retro-fade: sepia(40%) saturate(60%) brightness(110%);
+// 胶片质感
+$filter-retro-film: sepia(20%) contrast(110%) brightness(95%);

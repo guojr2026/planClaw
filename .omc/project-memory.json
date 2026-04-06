@@ -1,0 +1,232 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775448285779,
+  "projectRoot": "D:\\work\\planClaw",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "vue",
+        "version": "3.4.21",
+        "category": "frontend"
+      },
+      {
+        "name": "jest",
+        "version": "29.7.0",
+        "category": "testing"
+      },
+      {
+        "name": "vite",
+        "version": "5.2.8",
+        "category": "build"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "npm test",
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {
+      "dev:mp-weixin": "uni -p mp-weixin",
+      "build:mp-weixin": "uni build -p mp-weixin",
+      "test": "jest",
+      "test:coverage": "jest --coverage"
+    }
+  },
+  "conventions": {
+    "namingStyle": "camelCase",
+    "importStyle": "ES modules",
+    "testPattern": null,
+    "fileOrganization": "type-based"
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "src",
+      "tests"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "coverage": {
+      "path": "coverage",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1775448285748,
+      "keyFiles": [
+        "clover.xml",
+        "coverage-final.json",
+        "lcov.info"
+      ]
+    },
+    "dist": {
+      "path": "dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 12,
+      "lastAccessed": 1775448285749,
+      "keyFiles": [
+        "1.png",
+        "11.jpg",
+        "2.png",
+        "22.jpg",
+        "2222.png"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 4,
+      "lastAccessed": 1775448285757,
+      "keyFiles": [
+        "api.md",
+        "deployment.md",
+        "design.md",
+        "requirements.md"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 5,
+      "lastAccessed": 1775448285758,
+      "keyFiles": [
+        "App.vue",
+        "main.js",
+        "manifest.json",
+        "pages.json",
+        "uni.scss"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 1,
+      "lastAccessed": 1775448285758,
+      "keyFiles": [
+        "setup.cjs"
+      ]
+    },
+    "src\\components": {
+      "path": "src\\components",
+      "purpose": "UI components",
+      "fileCount": 0,
+      "lastAccessed": 1775448285759,
+      "keyFiles": []
+    },
+    "src\\pages": {
+      "path": "src\\pages",
+      "purpose": "Page components",
+      "fileCount": 0,
+      "lastAccessed": 1775448285760,
+      "keyFiles": []
+    },
+    "src\\static": {
+      "path": "src\\static",
+      "purpose": "Static files",
+      "fileCount": 0,
+      "lastAccessed": 1775448285760,
+      "keyFiles": []
+    },
+    "src\\utils": {
+      "path": "src\\utils",
+      "purpose": "Utility functions",
+      "fileCount": 4,
+      "lastAccessed": 1775448285760,
+      "keyFiles": [
+        "canvas-filter.js",
+        "quote-generator.js",
+        "storage.js"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src\\pages\\index\\index.vue",
+      "accessCount": 62,
+      "lastAccessed": 1775457333763,
+      "type": "file"
+    },
+    {
+      "path": "src\\pages.json",
+      "accessCount": 10,
+      "lastAccessed": 1775450555242,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 4,
+      "lastAccessed": 1775450027919,
+      "type": "file"
+    },
+    {
+      "path": "src\\uni.scss",
+      "accessCount": 3,
+      "lastAccessed": 1775450026834,
+      "type": "file"
+    },
+    {
+      "path": "src\\manifest.json",
+      "accessCount": 3,
+      "lastAccessed": 1775450047222,
+      "type": "file"
+    },
+    {
+      "path": "src\\App.vue",
+      "accessCount": 3,
+      "lastAccessed": 1775450057100,
+      "type": "file"
+    },
+    {
+      "path": "src\\components\\retro-header\\retro-header.vue",
+      "accessCount": 3,
+      "lastAccessed": 1775450057739,
+      "type": "file"
+    },
+    {
+      "path": "src",
+      "accessCount": 1,
+      "lastAccessed": 1775449996178,
+      "type": "directory"
+    },
+    {
+      "path": "src\\pages\\game\\dressup\\dressup.vue",
+      "accessCount": 1,
+      "lastAccessed": 1775450228354,
+      "type": "file"
+    },
+    {
+      "path": "src\\pages\\game\\quiz\\quiz.vue",
+      "accessCount": 1,
+      "lastAccessed": 1775450318018,
+      "type": "file"
+    },
+    {
+      "path": "src\\pages\\game\\loveline\\loveline.vue",
+      "accessCount": 1,
+      "lastAccessed": 1775450415599,
+      "type": "file"
+    },
+    {
+      "path": "src\\pages\\pet\\index\\index.vue",
+      "accessCount": 1,
+      "lastAccessed": 1775450535899,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
